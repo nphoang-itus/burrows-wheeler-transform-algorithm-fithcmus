@@ -1,6 +1,12 @@
 # BWT-algorithm
 Research Burrows–Wheeler Transform Algorithm
 
+## Tech Stack
+
+<p align="center">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+</p>
+
 # Cấu trúc thư mục
 
 `data/`
